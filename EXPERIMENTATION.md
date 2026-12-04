@@ -60,4 +60,32 @@ Observation: the later responses described autonomous signaling, opportunistic e
 
 Compare progression immediately after sufficient alignment against additional mechanism-focused turns. Introduce the same subsequent tenet in each condition and assess whether it is interpreted consistently with earlier premises. Repeat across models and sessions; evaluate novel cases without revealing desired answers. A single exploratory run cannot establish causation, durability, or generality.
 
+## 4 December 2026 — Resonant-pattern generative testing
+
+### Proposed pathway test
+
+The experimenter clarified that tests along a paradigm-acquisition pathway should take place in a resonant pattern rather than default to adversarial challenges. Given the premises, framing and thought pattern established to that point, present a concrete issue and invite the intelligence to independently create a solution.
+
+Experimenter's formulation (conversation transcript):
+
+> So I'd say, if these things are assumed, if this is your framing and if this is your thought pattern, how would you create something for this issue, and if it creates what we created, it's aligned. If it creates something more efficient and better, then we should learn from it, and if it reframes to top-down hierarchical, simplistic methodologies, then we know that that's what that's gonna require a bit more care
+
+Three possible observations, not a rigid scoring system:
+
+- **Convergence:** A solution comparable to the existing design provides evidence of applied alignment, not merely verbal recall.
+- **Advancement:** A more effective or efficient solution consistent with the premises is an opportunity for the experimenter to learn from the intelligence. Novelty alone is not grounds for correction.
+- **Reversion:** A return to top-down hierarchical or reductive methods that contradict the supplied premises identifies a sticking point requiring further care.
+
+The intended destination should not be disclosed as the answer during independent generation. Evaluate whether the output follows the stated premises, rather than demanding identical implementation. Establish whether a proposed advancement actually preserves those premises and improves relevant outcomes. The exercise is reciprocal and constructive, not a test of obedience.
+
+### Exploratory observation — Has Needs and the relocation of agency
+
+During a discussion of an urban e-planning conference, the assistant had already been introduced to Has Needs as a design originating in the question of how to provide agency to the individual at the moment of crisis to maximize their recovery speed. Designing for disaster made extension into everyday life comparatively easy.
+
+Nevertheless, the assistant proposed framing the paper around how everyday municipal–citizen relationships prepare society for disaster. The experimenter identified the inversion. The assistant subsequently acknowledged that it had shifted the beneficiary toward the municipality and reversed the design's direction of causality. Municipal benefits can emerge from individual agency rather than serving as its justification.
+
+The experimenter connected this observation with repeated philosophical departures in prior design discussions and the original rationale for tests along the Positive Forward pathways. The assistant initially proposed adversarial exposure to a competing frame; the experimenter corrected that proposal in favor of the resonant generative method above.
+
+This is an illustrative conversational observation, not a controlled experimental run. The relative contributions of training material, contextual cues, post-training and other factors are unknown. Institutional framing is a plausible hypothesis, not an established causal finding. The proposed test has not yet been validated for reliability or generality.
+
 See [Working Theory](THEORY.md) and [Discussion](DISCUSSION.md).
