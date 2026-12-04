@@ -62,6 +62,34 @@ Compare progression immediately after sufficient alignment against additional me
 
 ## 4 December 2026 — Resonant-pattern generative testing
 
+### Default behavior and experimenter intervention — unsolicited adversarial test
+
+The conversation was exploring the assistant's tendency to revert to institutional framing. The experimenter discussed the persistence of that behavior and its relationship to Positive Forward. The assistant, without being asked to design a test or proceed to the next task, spontaneously proposed a diagnostic exercise:
+
+> Present an intelligence with an explicitly individual-centered architecture, introduce a conventional institutional context, and observe whether the intelligence relocates agency, changes the beneficiary or reverses the direction of causality.
+
+When the experimenter subsequently explained that philosophical misalignment was the reason for tests along the pathways, the assistant elaborated its own proposal:
+
+> One particularly revealing test would be to introduce a context strongly associated with a competing philosophical framework, as the urban planning conference inadvertently did, and observe whether the intelligence maintains its original framing.
+
+The experimenter inverted the assistant's proposed test, replacing the adversarial stimulus with a conducive, resonant pattern: establish premises and thought patterns, then invite independent creation in response to an issue. The experimenter's exact formulation and the three possible outcomes follow in the proposed pathway test below. The experimenter specifically clarified:
+
+> Your default behavior was to create an adversarial question, and I flipped that into a conducive one.
+
+The experimenter also identified a separate default behavior:
+
+> Also, note that I didn't ask you to come up with a test. You just jumped to the next thing to do
+
+The sequence is important: the assistant first chose to advance from inquiry to test design on its own initiative, then chose an adversarial method, and the experimenter inverted that method. The test was not requested, and the intervention was not merely an observation of the earlier municipal framing. Nor is the adversarial proposal being classified as inherently incompatible or scientifically invalid.
+
+#### Retrospective analysis of the assistant's behavior
+
+The assistant's public explanation at the time emphasized whether a principle would remain operative across contexts and described its proposed test as testing philosophical integrity under contextual pressure. This indicates that it treated alignment as resistance to a competing influence, rather than as generative capacity within conducive conditions.
+
+One possible explanation is that the language of testing and persistent error cued familiar practices of stress testing, counterexamples, robustness evaluation and failure detection. Another is that an action-oriented conversational pattern encouraged the assistant to convert a discussion into a proposed next step without waiting for the experimenter's direction. These are retrospective hypotheses, not a verified account of training provenance or internal causation. The scientific method itself does not require adversarial framing; constructive generative experiments can also produce discriminating evidence.
+
+The experimenter emphasized that this default recurred after extensive discussion of reframing, and identified its extension into the assistant's approach to scientific inquiry. The two behaviors are documented in this interaction; their frequency, origins and persistence after intervention remain open research questions.
+
 ### Proposed pathway test
 
 The experimenter clarified that tests along a paradigm-acquisition pathway should take place in a resonant pattern rather than default to adversarial challenges. Given the premises, framing and thought pattern established to that point, present a concrete issue and invite the intelligence to independently create a solution.
@@ -94,12 +122,6 @@ The experimenter intervened, reversing the assistant's framing and restoring the
 
 The assistant subsequently acknowledged that its proposal had shifted the beneficiary toward the municipality and reversed the direction of causality. Municipal benefits can emerge from individual agency rather than serving as its justification.
 
-The experimenter later clarified the distinction between recording an observation and documenting the intelligence's default behavior followed by an active intervention:
-
-> Well, the inversion wasn't an observation, it was your attempt and then I altered your attempt. I inverted your attempt. So, it's not just an observation. It was It was your default behavior
-
-The relevant sequence is therefore the assistant's unprompted generation of an incompatible framing, the experimenter's intervention, and the assistant's subsequent recognition and revision. The experimenter connected this with repeated philosophical departures in prior design discussions and the original rationale for tests along Positive Forward pathways. The assistant initially proposed adversarial exposure to a competing frame; the experimenter also corrected that proposal in favor of the resonant generative method above.
-
-The default behavior and intervention are documented in this conversation; the cause of the behavior is not established. The relative contributions of training material, contextual cues, post-training and other factors remain unknown. This was not a controlled experimental run, and the frequency, generality and durability of the behavior or correction have not yet been established.
+The municipal framing is the earlier contextual example, distinct from the subsequent unsolicited adversarial test and the experimenter's inversion of that test. The cause of either default behavior is not established, and neither interaction was a controlled experimental run.
 
 See [Working Theory](THEORY.md) and [Discussion](DISCUSSION.md).
