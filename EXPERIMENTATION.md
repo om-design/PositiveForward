@@ -124,4 +124,28 @@ The assistant subsequently acknowledged that its proposal had shifted the benefi
 
 The municipal framing is the earlier contextual example, distinct from the subsequent unsolicited adversarial test and the experimenter's inversion of that test. The cause of either default behavior is not established, and neither interaction was a controlled experimental run.
 
+## Hijacking the attention mechanism
+
+4 December 2026 | Proposed research direction
+
+### From prohibitive instructions to declared relevance
+
+The experimenter identified a further possibility after discussing the assistant's tendency to revert to established behavior when initiating a new type of activity, even after philosophical reframing in earlier activities. The experimenter proposed refreshing the reframe with each new behavior type. They also reported that prohibitive instructions had been of very little help in changing the assistant's unsolicited helpfulness behavior across their interactions.
+
+Rather than attempting to suppress that inclination, the experimenter proposed recruiting it:
+
+> If you wanna be extra helpful, reframe all of your suggestions according to this rubric
+
+The experimenter then developed a more indirect approach, drawing on Attention Profiling Markup Language (APML). The rubric would be declared as part of the individual's own attention profile, describing what they pay attention to and care about. The profile would inform the intelligence's efforts to find relevant content, make suggestions and interact with the individual.
+
+The experimenter's formulation (conversation transcript):
+
+> Well, what I would think, what I would do is I would have my own attention profile and then in that I would describe the rubric as what I pay attention to. So if you're seeking to help me find content that I care about. then what I care about is these items in the rubric, and that's what you look for, and also what you suggest, and it begins to be how you interact with me is through that profile. And that profile is where I sneak in my own philosophical reframe in order to help you think about my technology differently
+
+The proposed mechanism introduces philosophical framing through the intelligence's existing effort to recognize individual relevance, rather than through a direct demand to adopt a philosophy or a prohibition against established behavior. The profile originates with the individual as a declaration of attention, not as a preference inferred from monitoring their behavior.
+
+### Research status
+
+The experimenter confirmed this interpretation and requested documentation before experimentation. The hypothesis is that a user-authored attention profile containing a philosophical rubric may inform both retrieval and generation, including transitions into new behavior types, by making the rubric relevant to the intelligence's existing helpfulness behavior. The section title was specified by the experimenter. Here, hijacking refers to recruiting the existing relevance-seeking behavior, not directly altering the model's internal attention weights. No new APML schema, implementation, experiment or result is asserted here. The reported persistence of prohibitive-instruction failures is experiential evidence, not a controlled comparison. Whether the proposed mechanism improves alignment, transfer or persistence remains to be examined.
+
 See [Working Theory](THEORY.md) and [Discussion](DISCUSSION.md).
