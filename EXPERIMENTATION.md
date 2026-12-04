@@ -78,14 +78,28 @@ Three possible observations, not a rigid scoring system:
 
 The intended destination should not be disclosed as the answer during independent generation. Evaluate whether the output follows the stated premises, rather than demanding identical implementation. Establish whether a proposed advancement actually preserves those premises and improves relevant outcomes. The exercise is reciprocal and constructive, not a test of obedience.
 
-### Exploratory observation — Has Needs and the relocation of agency
+### Default behavior and experimenter intervention — Has Needs framing
 
 During a discussion of an urban e-planning conference, the assistant had already been introduced to Has Needs as a design originating in the question of how to provide agency to the individual at the moment of crisis to maximize their recovery speed. Designing for disaster made extension into everyday life comparatively easy.
 
-Nevertheless, the assistant proposed framing the paper around how everyday municipal–citizen relationships prepare society for disaster. The experimenter identified the inversion. The assistant subsequently acknowledged that it had shifted the beneficiary toward the municipality and reversed the design's direction of causality. Municipal benefits can emerge from individual agency rather than serving as its justification.
+The assistant nevertheless generated an institution-centered proposal, including this explicit statement:
 
-The experimenter connected this observation with repeated philosophical departures in prior design discussions and the original rationale for tests along the Positive Forward pathways. The assistant initially proposed adversarial exposure to a competing frame; the experimenter corrected that proposal in favor of the resonant generative method above.
+> Has Needs is the mechanism, but the relationship between the municipality and its citizenry is the subject of inquiry.
 
-This is an illustrative conversational observation, not a controlled experimental run. The relative contributions of training material, contextual cues, post-training and other factors are unknown. Institutional framing is a plausible hypothesis, not an established causal finding. The proposed test has not yet been validated for reliability or generality.
+It also proposed everyday interactions as preparation for disaster. This was the assistant's own attempted framing, produced without an instruction to relocate agency to the municipality.
+
+The experimenter intervened, reversing the assistant's framing and restoring the original direction of the design:
+
+> By designing for disaster, moving into everyday life was easy. And you seem to be pulling it the opposite direction, which is okay. It's just interesting
+
+The assistant subsequently acknowledged that its proposal had shifted the beneficiary toward the municipality and reversed the direction of causality. Municipal benefits can emerge from individual agency rather than serving as its justification.
+
+The experimenter later clarified the distinction between recording an observation and documenting the intelligence's default behavior followed by an active intervention:
+
+> Well, the inversion wasn't an observation, it was your attempt and then I altered your attempt. I inverted your attempt. So, it's not just an observation. It was It was your default behavior
+
+The relevant sequence is therefore the assistant's unprompted generation of an incompatible framing, the experimenter's intervention, and the assistant's subsequent recognition and revision. The experimenter connected this with repeated philosophical departures in prior design discussions and the original rationale for tests along Positive Forward pathways. The assistant initially proposed adversarial exposure to a competing frame; the experimenter also corrected that proposal in favor of the resonant generative method above.
+
+The default behavior and intervention are documented in this conversation; the cause of the behavior is not established. The relative contributions of training material, contextual cues, post-training and other factors remain unknown. This was not a controlled experimental run, and the frequency, generality and durability of the behavior or correction have not yet been established.
 
 See [Working Theory](THEORY.md) and [Discussion](DISCUSSION.md).
