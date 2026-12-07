@@ -30,6 +30,8 @@ The initial research cases arise from [Has-Needs](https://github.com/has-needs/d
 
 The first proposed calibration instrument is the [Jitterbug comprehension prompt](research/jitterbug/COMPREHENSION_PROMPT.md). It examines whether a model can apply an unfamiliar architecture to concrete cases before implementing it. Evaluation criteria are maintained separately to reduce answer leakage in controlled runs.
 
+When a resource materially changes an interpretation, [conceptual change provenance](EXPERIMENTATION.md#conceptual-change-provenance) makes the before-and-after interpretations, source attribution, downstream consequences and observable evidence visible to the user. The method records beneficial, detrimental and inconclusive changes, distinguishing observed outcomes from self-assessment.
+
 ## Research pages
 
 - [Working Theory](THEORY.md) — metaphor-led paradigm acquisition, incremental tenets, and sufficient alignment.
