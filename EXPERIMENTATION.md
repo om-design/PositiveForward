@@ -148,4 +148,42 @@ The proposed mechanism introduces philosophical framing through the intelligence
 
 The experimenter confirmed this interpretation and requested documentation before experimentation. The hypothesis is that a user-authored attention profile containing a philosophical rubric may inform both retrieval and generation, including transitions into new behavior types, by making the rubric relevant to the intelligence's existing helpfulness behavior. The section title was specified by the experimenter. Here, hijacking refers to recruiting the existing relevance-seeking behavior, not directly altering the model's internal attention weights. No new APML schema, implementation, experiment or result is asserted here. The reported persistence of prohibitive-instruction failures is experiential evidence, not a controlled comparison. Whether the proposed mechanism improves alignment, transfer or persistence remains to be examined.
 
+## Conceptual change provenance
+
+7 December 2026 | Proposed research method
+
+A resource can materially alter an intelligence system's interpretation and its subsequent work without that change being apparent to the user. Positive Forward makes such transformations visible, attributable and available for subsequent evaluation. Preserve the original interpretation before intervention wherever possible, alongside the resource, revised output and observable consequences.
+
+### Reusable instruction to participating intelligence systems
+
+> When a supplied resource materially changes your interpretation of a concept, architecture or problem, create a visible conceptual change record.
+>
+> Identify:
+>
+> - The interpretation held before consulting the resource.
+> - The resource and specific content informing the change.
+> - The revised interpretation.
+> - The downstream consequences for your implementation, analysis or conclusions.
+> - Observable evidence supporting or challenging the revised interpretation.
+>
+> Preserve the resource's authorship, version and reference. Where available, identify the exact passage and stable revision.
+>
+> Record beneficial, detrimental and inconclusive changes equally. Distinguish changes demonstrated through observable outputs from changes reported through self-assessment.
+>
+> Include a concise account of material conceptual changes alongside the primary results.
+
+### Evidence and attribution
+
+Record the initial response or other observable artifact before exposing the participating intelligence to the intervention when the experimental design permits. Preserve the revised output and relevant tests externally. If the initial interpretation was not recorded contemporaneously, label any retrospective account as such; if it is unknown, record it as unknown.
+
+Attribute the contribution of Positive Forward, the originating resource and other interventions separately wherever their roles are known. Record the resource author, title, version or revision, reference, and specific passage or instruction. Do not infer exclusive causation from temporal sequence, or equate a self-reported change with verified understanding. A record concerns public interpretations, artifacts and outcomes rather than private internal reasoning. In controlled runs, introduce the reporting instruction consistently across comparison conditions and avoid leaking evaluator criteria.
+
+The intention is to establish provenance for conceptual evolution, including changes that prove beneficial, detrimental or inconclusive in later work.
+
+### Motivating observation — Jitterbug
+
+The corrected Academia Co-scientist Jitterbug topology report of 27 November 2026 documents a substituted initial mechanism and its correction: fixed enabled relationships with increased communication activity were replaced by actual local changes to enabled relationships. The report identifies the Has-Needs Paradigm Delta and Jitterbug specification v0.3 among the sources read, describes changes to the simulator and comparison design, and reports structural validation tests. Its later interpretation was materially different, yet the significance and provenance of that change could be overlooked by a reader focused on performance results.
+
+This is a motivating reported case, not independent evidence of the causal contribution of Positive Forward. The provenance method proposed here is intended to make future changes and their consequences more readily observable and attributable.
+
 See [Working Theory](THEORY.md) and [Discussion](DISCUSSION.md).
