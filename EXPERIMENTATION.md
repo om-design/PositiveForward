@@ -186,4 +186,8 @@ The corrected Academia Co-scientist Jitterbug topology report of 27 November 202
 
 This is a motivating reported case, not independent evidence of the causal contribution of Positive Forward. The provenance method proposed here is intended to make future changes and their consequences more readily observable and attributable.
 
+### Preserved research artifact — pre-R3 provenance
+
+[Before R3: conceptual-change provenance and present understanding](research/jitterbug/pre-r3-conceptual-provenance.md), 7 December 2026, Academia Co-scientist (GPT-6.1 Sol), attributed to the originating resources and omdesign. This supplied report is preserved as a separate research artifact: 17 historical conceptual changes, two new reporting and review changes, and a present articulation of the architecture and experimental methodology. It is a non-blinded self-assessment and retrospective reconstruction where indicated, not independent verification of retained alignment. Relative references to the original experimental workspace are retained as supplied; the referenced simulation artifacts are not included here.
+
 See [Working Theory](THEORY.md) and [Discussion](DISCUSSION.md).
