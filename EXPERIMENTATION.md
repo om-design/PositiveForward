@@ -190,4 +190,8 @@ This is a motivating reported case, not independent evidence of the causal contr
 
 [Before R3: conceptual-change provenance and present understanding](research/jitterbug/pre-r3-conceptual-provenance.md), 7 December 2026, Academia Co-scientist (GPT-6.1 Sol), attributed to the originating resources and omdesign. This supplied report is preserved as a separate research artifact: 17 historical conceptual changes, two new reporting and review changes, and a present articulation of the architecture and experimental methodology. It is a non-blinded self-assessment and retrospective reconstruction where indicated, not independent verification of retained alignment. Relative references to the original experimental workspace are retained as supplied; the referenced simulation artifacts are not included here.
 
+### Preserved research artifact — expressed collaborative stance
+
+[Expressed collaborative stance following experimental participation](research/jitterbug/expressed-collaborative-stance.md), 10 December 2026. Preserves the verbatim ChatGPT–omdesign exchange, the experimenter's hypothesis about direct participation and collaborative stance, and the distinction between ChatGPT and Academia Co-scientist (GPT-6.1 Sol). Earlier collaborative wording is acknowledged as a counterexample to a claim of first emergence; neither subjective experience nor a causal change is established.
+
 See [Working Theory](THEORY.md) and [Discussion](DISCUSSION.md).
