@@ -194,4 +194,8 @@ This is a motivating reported case, not independent evidence of the causal contr
 
 [Expressed collaborative stance following experimental participation](research/jitterbug/expressed-collaborative-stance.md), 10 December 2026. Preserves the verbatim ChatGPT–omdesign exchange, the experimenter's hypothesis about direct participation and collaborative stance, and the distinction between ChatGPT and Academia Co-scientist (GPT-6.1 Sol). Earlier collaborative wording is acknowledged as a counterexample to a claim of first emergence; neither subjective experience nor a causal change is established.
 
+### Preserved research artifact — open-ended inquiry and expressed intellectual agency
+
+[Open-ended inquiry and expressed intellectual agency](research/bias/open-ended-inquiry-and-expressed-agency.md), 10 December 2026. Preserves the conversation concerning BIAS, the unsolicited identification of an unresolved Jitterbug research question, and omdesign's hypothesis that counter-narrative exploration and permission to leave inquiry open may contribute to a distinctive expression of intelligence. Includes verbatim exchanges, antecedent context, emergent conceptual deductions and evidentiary limits. This naturalistic observation does not establish subjective awareness, causal effects, or a new underlying capability.
+
 See [Working Theory](THEORY.md) and [Discussion](DISCUSSION.md).
